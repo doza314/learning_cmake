@@ -1,0 +1,3 @@
+/Users/ryan/Desktop/test programs/SFML Networking/src/build/CMakeFiles/sfml_net.dir
+/Users/ryan/Desktop/test programs/SFML Networking/src/build/CMakeFiles/edit_cache.dir
+/Users/ryan/Desktop/test programs/SFML Networking/src/build/CMakeFiles/rebuild_cache.dir
